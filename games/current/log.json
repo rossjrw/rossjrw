@@ -160,7 +160,7 @@
     "time": "2026-11-30T15:13:23.582Z",
     "team": "w",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/e111e804e2e7df4d48eeaaa606baed3781c72da1/games/current/board.4949.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -169,6 +169,23 @@
     },
     "fromPosition": 2,
     "toPosition": 5,
+    "roll": 3
+  },
+  {
+    "username": "esterdesign13-byte",
+    "issue": 4950,
+    "time": "2026-11-30T15:59:36.291Z",
+    "team": "b",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 4,
+    "toPosition": 7,
     "roll": 3
   }
 ]
