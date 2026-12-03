@@ -10,7 +10,7 @@ You're on a team! :wave:
 * If you've not yet played a turn this game, make a move now to join the **:black_circle:black** team.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rossjrw/rossjrw/play/games/current/board.4951.svg">
+  <img src="https://raw.githubusercontent.com/rossjrw/rossjrw/play/games/current/board.4952.svg">
 </p>
 
 **:black_circle:Black team:** You rolled a 2!
@@ -18,8 +18,9 @@ What would you like to do?
 
 | Choices *(pick one of them!)* |
 | --- |
+  | [    Move a new piece to tile 2](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-2%400-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
   | [    Move the piece on tile 1 to tile 3](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-2%401-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
-  | [:rosette:    Move the piece on tile 2 to tile 4](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-2%402-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
+  | [    Move the piece on tile 4 to tile 6](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-2%404-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
 
 -----
 
@@ -38,7 +39,7 @@ What would you like to do?
         <td>:white_circle: <b> White team</b></td>
       </tr>
       <tr align="center">
-        <td><b><img src="https://github.com/Casper-Guo.png?size=16" alt="" width="16"> <a href="https://github.com/Casper-Guo">Casper-Guo</a></b> (4)<br><b><img src="https://github.com/esterdesign13-byte.png?size=16" alt="" width="16"> <a href="https://github.com/esterdesign13-byte">esterdesign13-byte</a></b> (1)</td>
+        <td><b><img src="https://github.com/Casper-Guo.png?size=16" alt="" width="16"> <a href="https://github.com/Casper-Guo">Casper-Guo</a></b> (5)<br><b><img src="https://github.com/esterdesign13-byte.png?size=16" alt="" width="16"> <a href="https://github.com/esterdesign13-byte">esterdesign13-byte</a></b> (1)</td>
         <td><b><img src="https://github.com/AdityaSreevatsaK.png?size=16" alt="" width="16"> <a href="https://github.com/AdityaSreevatsaK">AdityaSreevatsaK</a></b> (3)<br><b><img src="https://github.com/MatissesProjects.png?size=16" alt="" width="16"> <a href="https://github.com/MatissesProjects">MatissesProjects</a></b> (2)<br><b><img src="https://github.com/VoidLance.png?size=16" alt="" width="16"> <a href="https://github.com/VoidLance">VoidLance</a></b> (1)</td>
       </tr>
     </tbody>
@@ -50,7 +51,8 @@ Moves played in this game, most recent first:
 
 | Time | Turn | Event | Issue | Board |
 | :---: | :---: | :--- | :---: | :---: |
-| 3rd Dec 2026 18:31 | **13** | :white_circle: <img src="https://github.com/AdityaSreevatsaK.png?size=16" alt="" width="16"> **[AdityaSreevatsaK](https://github.com/AdityaSreevatsaK)** moved a white piece from position 5 to position 7 — captured a black piece :crossed_swords:   | [#4951](https://github.com/rossjrw/rossjrw/issues/4951) |  |
+| 3rd Dec 2026 18:47 | **14** | :black_circle: <img src="https://github.com/Casper-Guo.png?size=16" alt="" width="16"> **[Casper-Guo](https://github.com/Casper-Guo)** moved a black piece from position 2 to position 4  — claimed a rosette :rosette:  | [#4952](https://github.com/rossjrw/rossjrw/issues/4952) |  |
+| 3rd Dec 2026 18:31 | **13** | :white_circle: <img src="https://github.com/AdityaSreevatsaK.png?size=16" alt="" width="16"> **[AdityaSreevatsaK](https://github.com/AdityaSreevatsaK)** moved a white piece from position 5 to position 7 — captured a black piece :crossed_swords:   | [#4951](https://github.com/rossjrw/rossjrw/issues/4951) | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/cf9b84b6a4c6288bb582ac337ff5d807edfc35d6/games/current/board.4951.svg) |
 | 30th Nov 2026 15:59 | **12** | :black_circle: <img src="https://github.com/esterdesign13-byte.png?size=16" alt="" width="16"> **[esterdesign13-byte](https://github.com/esterdesign13-byte)** moved a black piece from position 4 to position 7    | [#4950](https://github.com/rossjrw/rossjrw/issues/4950) | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/2cb7dbca8314d3caec7c229ce300147fce7e3091/games/current/board.4950.svg) |
 | 30th Nov 2026 15:13 | **11** | :white_circle: <img src="https://github.com/VoidLance.png?size=16" alt="" width="16"> **[VoidLance](https://github.com/VoidLance)** moved a white piece from position 2 to position 5    | [#4949](https://github.com/rossjrw/rossjrw/issues/4949) | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/e111e804e2e7df4d48eeaaa606baed3781c72da1/games/current/board.4949.svg) |
 | 18th Nov 2026 20:26 | **10** | :black_circle:  The black team rolled a 0 and their turn was automatically passed |  | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/a209a0eaad7a8ff52db9dae607c3e230cf195ac1/games/current/board.4942.svg) |
