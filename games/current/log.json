@@ -211,7 +211,7 @@
     "time": "2026-12-03T18:47:09.685Z",
     "team": "b",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/be13b36e50e425f11716163f8a344c155b7c653a/games/current/board.4952.svg",
     "events": {
       "rosetteClaimed": true,
       "captureHappened": false,
@@ -220,6 +220,23 @@
     },
     "fromPosition": 2,
     "toPosition": 4,
+    "roll": 2
+  },
+  {
+    "username": "Casper-Guo",
+    "issue": 4953,
+    "time": "2026-12-03T19:45:59.586Z",
+    "team": "b",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 1,
+    "toPosition": 3,
     "roll": 2
   }
 ]
