@@ -177,7 +177,7 @@
     "time": "2026-11-30T15:59:36.291Z",
     "team": "b",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/2cb7dbca8314d3caec7c229ce300147fce7e3091/games/current/board.4950.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -187,5 +187,22 @@
     "fromPosition": 4,
     "toPosition": 7,
     "roll": 3
+  },
+  {
+    "username": "AdityaSreevatsaK",
+    "issue": 4951,
+    "time": "2026-12-03T18:31:31.105Z",
+    "team": "w",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": true,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 5,
+    "toPosition": 7,
+    "roll": 2
   }
 ]
