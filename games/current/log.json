@@ -228,7 +228,7 @@
     "time": "2026-12-03T19:45:59.586Z",
     "team": "b",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/e361f544672a0a6ccbb7d74f7a7f9da12dd53bb8/games/current/board.4953.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -238,5 +238,22 @@
     "fromPosition": 1,
     "toPosition": 3,
     "roll": 2
+  },
+  {
+    "username": "MominulMoon",
+    "issue": 4954,
+    "time": "2026-12-06T10:56:47.953Z",
+    "team": "w",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 7,
+    "toPosition": 11,
+    "roll": 4
   }
 ]
