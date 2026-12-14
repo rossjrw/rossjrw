@@ -330,6 +330,23 @@
     "time": "2026-12-12T22:39:40.670Z",
     "team": "b",
     "action": "move",
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/c8c298839ce7b40bdb7e969bc68826630162992e/games/current/board.4959.svg",
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 0,
+    "toPosition": 3,
+    "roll": 3
+  },
+  {
+    "username": "mukesh-durga",
+    "issue": 4960,
+    "time": "2026-12-14T16:50:50.830Z",
+    "team": "w",
+    "action": "move",
     "boardImage": null,
     "events": {
       "rosetteClaimed": false,
