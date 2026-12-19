@@ -381,7 +381,7 @@
     "time": "2026-12-14T18:11:20.112Z",
     "team": "b",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/10c16db83aa8a9c544316c2cb00cc28617bcee6a/games/current/board.4962.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": true,
@@ -391,5 +391,22 @@
     "fromPosition": 4,
     "toPosition": 7,
     "roll": 3
+  },
+  {
+    "username": "AdAstrocat",
+    "issue": 4963,
+    "time": "2026-12-19T16:55:17.189Z",
+    "team": "w",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": true,
+      "gameWon": false
+    },
+    "fromPosition": 13,
+    "toPosition": 15,
+    "roll": 2
   }
 ]
