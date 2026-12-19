@@ -449,7 +449,7 @@
     "time": "2026-12-19T18:24:42.024Z",
     "team": "w",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/83f46bf35bc9bd0b056d5d9426aeeae5ec262818/games/current/board.4966.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -459,5 +459,22 @@
     "fromPosition": 3,
     "toPosition": 5,
     "roll": 2
+  },
+  {
+    "username": "Toby222",
+    "issue": 4967,
+    "time": "2026-12-19T18:38:18.489Z",
+    "team": "b",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 8,
+    "toPosition": 11,
+    "roll": 3
   }
 ]
