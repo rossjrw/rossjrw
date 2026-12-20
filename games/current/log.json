@@ -466,7 +466,7 @@
     "time": "2026-12-19T18:38:18.489Z",
     "team": "b",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/96d81cb01ef744741ec06eeb50bc864a9bf3055c/games/current/board.4967.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -475,6 +475,23 @@
     },
     "fromPosition": 8,
     "toPosition": 11,
+    "roll": 3
+  },
+  {
+    "username": "vismay-b-srinivas",
+    "issue": 4968,
+    "time": "2026-12-20T15:58:57.040Z",
+    "team": "w",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 0,
+    "toPosition": 3,
     "roll": 3
   }
 ]
