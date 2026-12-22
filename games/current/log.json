@@ -619,7 +619,7 @@
     "time": "2026-12-22T22:03:11.875Z",
     "team": "w",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/9b91337562379a7463edfdc94925f61a438e5eab/games/current/board.4976.svg",
     "events": {
       "rosetteClaimed": true,
       "captureHappened": false,
@@ -629,5 +629,22 @@
     "fromPosition": 3,
     "toPosition": 4,
     "roll": 1
+  },
+  {
+    "username": "Oph72",
+    "issue": 4977,
+    "time": "2026-12-22T22:03:45.060Z",
+    "team": "w",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 8,
+    "toPosition": 10,
+    "roll": 2
   }
 ]
