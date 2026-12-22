@@ -534,7 +534,7 @@
     "time": "2026-12-22T15:26:05.007Z",
     "team": "b",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/15a937a704d07292fc4e8e7f69654be468745b34/games/current/board.4971.svg",
     "events": {
       "rosetteClaimed": true,
       "captureHappened": false,
@@ -544,5 +544,22 @@
     "fromPosition": 13,
     "toPosition": 14,
     "roll": 1
+  },
+  {
+    "username": "JeBance",
+    "issue": 4972,
+    "time": "2026-12-22T15:27:31.477Z",
+    "team": "b",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 9,
+    "toPosition": 12,
+    "roll": 3
   }
 ]
