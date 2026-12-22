@@ -585,7 +585,7 @@
     "time": "2026-12-22T17:08:47.080Z",
     "team": "w",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/1bc4012ad2f8dd605cd1694bf932bf2273043697/games/current/board.4974.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -595,5 +595,22 @@
     "fromPosition": 0,
     "toPosition": 2,
     "roll": 2
+  },
+  {
+    "username": "avantazh",
+    "issue": 4975,
+    "time": "2026-12-22T20:25:35.838Z",
+    "team": "b",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 0,
+    "toPosition": 3,
+    "roll": 3
   }
 ]
