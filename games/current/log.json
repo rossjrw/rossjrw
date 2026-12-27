@@ -874,7 +874,7 @@
     "time": "2026-12-27T00:38:25.681Z",
     "team": "b",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/bac78ceabe3754a7be7e926c5c837743be8c88a1/games/current/board.4993.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -884,5 +884,22 @@
     "fromPosition": 0,
     "toPosition": 2,
     "roll": 2
+  },
+  {
+    "username": "siuccc",
+    "issue": 4994,
+    "time": "2026-12-27T06:53:40.977Z",
+    "team": "w",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 3,
+    "toPosition": 6,
+    "roll": 3
   }
 ]
