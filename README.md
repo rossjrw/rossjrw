@@ -10,16 +10,17 @@ You're on a team! :wave:
 * If you've not yet played a turn this game, make a move now to join the **:white_circle:white** team.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rossjrw/rossjrw/play/games/current/board.5005.svg">
+  <img src="https://raw.githubusercontent.com/rossjrw/rossjrw/play/games/current/board.5006.svg">
 </p>
 
-**:white_circle:White team:** You rolled a 2!
+**:white_circle:White team:** You rolled a 3!
 What would you like to do?
 
 | Choices *(pick one of them!)* |
 | --- |
-  | [:rosette:    Move the piece on tile 2 to tile 4](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-2%402-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
-  | [    Move the piece on tile 5 to tile 7](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-2%405-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
+  | [    Move a new piece to tile 3](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-3%400-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
+  | [    Move the piece on tile 4 to tile 7](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-3%404-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
+  | [:rosette:    Move the piece on tile 5 to tile 8](https://github.com/rossjrw/rossjrw/issues/new?title=ur-move-3%405-0&body=Press+Submit%21+You+don%27t+need+to+edit+this+text+or+do+anything+else.%0D%0A%0D%0ABe+aware+that+your+move+can+take+a+minute+or+two+to+process.) |
 
 -----
 
@@ -39,7 +40,7 @@ What would you like to do?
       </tr>
       <tr align="center">
         <td><b><img src="https://github.com/Casper-Guo.png?size=16" alt="" width="16"> <a href="https://github.com/Casper-Guo">Casper-Guo</a></b> (18)<br><b><img src="https://github.com/JeBance.png?size=16" alt="" width="16"> <a href="https://github.com/JeBance">JeBance</a></b> (7)<br><b><img src="https://github.com/guru2050.png?size=16" alt="" width="16"> <a href="https://github.com/guru2050">guru2050</a></b> (6)<br><b><img src="https://github.com/esterdesign13-byte.png?size=16" alt="" width="16"> <a href="https://github.com/esterdesign13-byte">esterdesign13-byte</a></b> (1)<br><b><img src="https://github.com/Toby222.png?size=16" alt="" width="16"> <a href="https://github.com/Toby222">Toby222</a></b> (1)<br><b><img src="https://github.com/avantazh.png?size=16" alt="" width="16"> <a href="https://github.com/avantazh">avantazh</a></b> (1)</td>
-        <td><b><img src="https://github.com/Oph72.png?size=16" alt="" width="16"> <a href="https://github.com/Oph72">Oph72</a></b> (15)<br><b><img src="https://github.com/AdityaSreevatsaK.png?size=16" alt="" width="16"> <a href="https://github.com/AdityaSreevatsaK">AdityaSreevatsaK</a></b> (5)<br><b><img src="https://github.com/MatissesProjects.png?size=16" alt="" width="16"> <a href="https://github.com/MatissesProjects">MatissesProjects</a></b> (2)<br><b><img src="https://github.com/AdAstrocat.png?size=16" alt="" width="16"> <a href="https://github.com/AdAstrocat">AdAstrocat</a></b> (2)<br><b><img src="https://github.com/VoidLance.png?size=16" alt="" width="16"> <a href="https://github.com/VoidLance">VoidLance</a></b> (1)<br><b><img src="https://github.com/MominulMoon.png?size=16" alt="" width="16"> <a href="https://github.com/MominulMoon">MominulMoon</a></b> (1)<br><b><img src="https://github.com/mukesh-durga.png?size=16" alt="" width="16"> <a href="https://github.com/mukesh-durga">mukesh-durga</a></b> (1)<br><b><img src="https://github.com/vismay-b-srinivas.png?size=16" alt="" width="16"> <a href="https://github.com/vismay-b-srinivas">vismay-b-srinivas</a></b> (1)<br><b><img src="https://github.com/siuccc.png?size=16" alt="" width="16"> <a href="https://github.com/siuccc">siuccc</a></b> (1)</td>
+        <td><b><img src="https://github.com/Oph72.png?size=16" alt="" width="16"> <a href="https://github.com/Oph72">Oph72</a></b> (16)<br><b><img src="https://github.com/AdityaSreevatsaK.png?size=16" alt="" width="16"> <a href="https://github.com/AdityaSreevatsaK">AdityaSreevatsaK</a></b> (5)<br><b><img src="https://github.com/MatissesProjects.png?size=16" alt="" width="16"> <a href="https://github.com/MatissesProjects">MatissesProjects</a></b> (2)<br><b><img src="https://github.com/AdAstrocat.png?size=16" alt="" width="16"> <a href="https://github.com/AdAstrocat">AdAstrocat</a></b> (2)<br><b><img src="https://github.com/VoidLance.png?size=16" alt="" width="16"> <a href="https://github.com/VoidLance">VoidLance</a></b> (1)<br><b><img src="https://github.com/MominulMoon.png?size=16" alt="" width="16"> <a href="https://github.com/MominulMoon">MominulMoon</a></b> (1)<br><b><img src="https://github.com/mukesh-durga.png?size=16" alt="" width="16"> <a href="https://github.com/mukesh-durga">mukesh-durga</a></b> (1)<br><b><img src="https://github.com/vismay-b-srinivas.png?size=16" alt="" width="16"> <a href="https://github.com/vismay-b-srinivas">vismay-b-srinivas</a></b> (1)<br><b><img src="https://github.com/siuccc.png?size=16" alt="" width="16"> <a href="https://github.com/siuccc">siuccc</a></b> (1)</td>
       </tr>
     </tbody>
   </table>
@@ -50,7 +51,8 @@ Moves played in this game, most recent first:
 
 | Time | Turn | Event | Issue | Board |
 | :---: | :---: | :--- | :---: | :---: |
-| 30th Dec 2026 05:18 | **67** | :black_circle: <img src="https://github.com/guru2050.png?size=16" alt="" width="16"> **[guru2050](https://github.com/guru2050)** moved a black piece from position 8 to position 10    | [#5005](https://github.com/rossjrw/rossjrw/issues/5005) |  |
+| 30th Dec 2026 18:28 | **68** | :white_circle: <img src="https://github.com/Oph72.png?size=16" alt="" width="16"> **[Oph72](https://github.com/Oph72)** moved a white piece from position 2 to position 4  — claimed a rosette :rosette:  | [#5006](https://github.com/rossjrw/rossjrw/issues/5006) |  |
+| 30th Dec 2026 05:18 | **67** | :black_circle: <img src="https://github.com/guru2050.png?size=16" alt="" width="16"> **[guru2050](https://github.com/guru2050)** moved a black piece from position 8 to position 10    | [#5005](https://github.com/rossjrw/rossjrw/issues/5005) | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/8482c9ebb595fa2f2d8b7c645c057c0de3286ad2/games/current/board.5005.svg) |
 | 29th Dec 2026 22:13 | **66** | :white_circle: <img src="https://github.com/Oph72.png?size=16" alt="" width="16"> **[Oph72](https://github.com/Oph72)** moved a white piece from position 4 to position 5    | [#5004](https://github.com/rossjrw/rossjrw/issues/5004) | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/3a0c9c732a56e7c1d401854cc5e2ba528cec8d68/games/current/board.5004.svg) |
 | 29th Dec 2026 18:58 | **65** | :black_circle: <img src="https://github.com/Casper-Guo.png?size=16" alt="" width="16"> **[Casper-Guo](https://github.com/Casper-Guo)** moved a black piece from position 10 to position 12    | [#5003](https://github.com/rossjrw/rossjrw/issues/5003) | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/b77bdeebfefa39a2ed6b66f081e432d78c83bc13/games/current/board.5003.svg) |
 | 29th Dec 2026 18:56 | **64** | :black_circle: <img src="https://github.com/Casper-Guo.png?size=16" alt="" width="16"> **[Casper-Guo](https://github.com/Casper-Guo)** moved a black piece from position 4 to position 8  — claimed a rosette :rosette:  | [#5002](https://github.com/rossjrw/rossjrw/issues/5002) | [link](https://raw.githubusercontent.com/rossjrw/rossjrw/e9c9cf4a555b410ebb15df90e9da99ed2e160682/games/current/board.5002.svg) |
