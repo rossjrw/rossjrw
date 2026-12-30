@@ -1085,7 +1085,7 @@
     "time": "2026-12-29T22:13:21.815Z",
     "team": "w",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/3a0c9c732a56e7c1d401854cc5e2ba528cec8d68/games/current/board.5004.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -1095,5 +1095,22 @@
     "fromPosition": 4,
     "toPosition": 5,
     "roll": 1
+  },
+  {
+    "username": "guru2050",
+    "issue": 5005,
+    "time": "2026-12-30T05:18:23.113Z",
+    "team": "b",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 8,
+    "toPosition": 10,
+    "roll": 2
   }
 ]
