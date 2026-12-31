@@ -1153,7 +1153,7 @@
     "time": "2026-12-30T18:29:37.061Z",
     "team": "w",
     "action": "move",
-    "boardImage": null,
+    "boardImage": "https://raw.githubusercontent.com/rossjrw/rossjrw/35d1f3f9e29f812a149213a6b9843a50bc1870d8/games/current/board.5008.svg",
     "events": {
       "rosetteClaimed": false,
       "captureHappened": false,
@@ -1162,6 +1162,23 @@
     },
     "fromPosition": 0,
     "toPosition": 3,
+    "roll": 3
+  },
+  {
+    "username": "JeBance",
+    "issue": 5009,
+    "time": "2026-12-31T08:33:57.724Z",
+    "team": "b",
+    "action": "move",
+    "boardImage": null,
+    "events": {
+      "rosetteClaimed": false,
+      "captureHappened": false,
+      "ascensionHappened": false,
+      "gameWon": false
+    },
+    "fromPosition": 10,
+    "toPosition": 13,
     "roll": 3
   }
 ]
